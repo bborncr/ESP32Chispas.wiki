@@ -1,4 +1,4 @@
-# JSON settings file
+## JSON settings file
 `settings.json` stored in / of the esp32.
 
 The key/values `Interval` and `led` are examples of optional variables that can be used by the program and changed on the fly using the `DCMD` topic. The rest of the key/values are mandatory.
@@ -16,7 +16,7 @@ Note: If the broker does not use username/password used closed empty quotes "" a
 "led": "off"
 }
 ```
-
+## Main.py file 
 Example usage:
 `main.py`
 ```
