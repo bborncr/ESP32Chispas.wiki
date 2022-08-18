@@ -8,5 +8,5 @@ The Chispas module is attempt to reproduce some of the features of the Sparkplug
 * provide a mechanism for the auto discovery of devices
 
 ## Table of Contents
-* Namespace Definition
-* Module Usage
+* [Namespace Definition](https://github.com/bborncr/ESP32Chispas/wiki/Namespace)
+* [Module Usage](https://github.com/bborncr/ESP32Chispas/wiki/Usage)
